@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Temperature Converter - Convert Celsius, Fahrenheit and Kelvin easily.">
+
+    <title>Temperature Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="logo">TempConvert</a>
+
+            
+        </nav>
+    </header>
+
+    <!-- Main Section -->
+    <main>
+
+        <section class="converter-section">
+
+            <div class="intro">
+                <p class="intro-label">SMART TEMPERATURE TOOL</p>
+
+                <h1>Temperature Converter</h1>
+
+                <p>
+                    Convert temperatures quickly and accurately
+                    between Celsius, Fahrenheit and Kelvin.
+                </p>
+            </div>
+
+            <!-- Converter Card -->
+            <div class="converter-card">
+
+                <div class="card-heading">
+                    <span class="temperature-icon">🌡️</span>
+                    <h2>Convert Temperature</h2>
+                    <p>Enter a value and select the temperature units.</p>
+                </div>
+
+                <!-- Input -->
+                <div class="form-group">
+                    <label for="temperature">Enter Temperature</label>
+
+                    <input
+                        type="number"
+                        id="temperature"
+                        placeholder="Enter temperature"
+                        step="any">
+                </div>
+
+                <!-- From Unit -->
+                <div class="form-group">
+                    <label for="fromUnit">From</label>
+
+                    <select id="fromUnit">
+                        <option value="C">Celsius (°C)</option>
+                        <option value="F">Fahrenheit (°F)</option>
+                        <option value="K">Kelvin (K)</option>
+                    </select>
+                </div>
+
+                <!-- To Unit -->
+                <div class="form-group">
+                    <label for="toUnit">To</label>
+
+                    <select id="toUnit">
+                        <option value="F">Fahrenheit (°F)</option>
+                        <option value="C">Celsius (°C)</option>
+                        <option value="K">Kelvin (K)</option>
+                    </select>
+                </div>
+
+                <!-- Buttons -->
+                <div class="button-group">
+
+                    <button type="button" id="convertBtn">
+                        Convert Temperature
+                    </button>
+
+                    <button type="button" id="resetBtn" class="reset-btn">
+                        Reset
+                    </button>
+
+                </div>
+
+                <!-- Result -->
+                <div class="result-box" id="resultBox" aria-live="polite">
+
+                    <p class="result-label">CONVERSION RESULT</p>
+
+                    <h2 id="result">--</h2>
+
+                    <p id="resultMessage">
+                        Your result will appear here.
+                    </p>
+
+                </div>
+
+                <p class="error-message" id="errorMessage"
+                   role="alert"></p>
+
+            </div>
+
+        </section>
+
+        <!-- Information Section -->
+        <section class="info-section">
+
+            <h2>Temperature Units</h2>
+
+            <div class="unit-grid">
+
+                <div class="unit-card">
+                    <span>°C</span>
+                    <h3>Celsius</h3>
+                    <p>Commonly used for everyday temperature measurements.</p>
+                </div>
+
+                <div class="unit-card">
+                    <span>°F</span>
+                    <h3>Fahrenheit</h3>
+                    <p>Commonly used for temperature measurements in the USA.</p>
+                </div>
+
+                <div class="unit-card">
+                    <span>K</span>
+                    <h3>Kelvin</h3>
+                    <p>Used in scientific measurements and physics.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 TempConvert. </p>
+        
+    </footer>
+
+</body>
+</html>
