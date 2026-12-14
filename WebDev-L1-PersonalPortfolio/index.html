@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Monika Kadam's Personal Portfolio">
+    <title>Monika Kadam | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <a class="logo" href="#home">MyPortfolio</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home / Hero Section -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <p class="intro-label">HELLO, I'M</p>
+
+                <h1>MONIKA KADAM</h1>
+
+                <h2>Frontend Developer </h2>
+
+                <p class="hero-description">
+                    I enjoy creating clean, simple and user-friendly
+                    websites. I am passionate about learning web
+                    technologies and building practical projects.
+                </p>
+
+                <a href="#projects" class="primary-button">
+                    View My Projects
+                </a>
+            </div>
+
+            <!-- Profile Photo -->
+            <img
+                class="profile-photo"
+                src="images/profile.jpg"
+                alt="Monika Kadam Profile Photo">
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="section about-section" id="about">
+
+            <div class="section-heading">
+                <p class="section-label">GET TO KNOW ME</p>
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-content">
+
+                <p>
+                    Hello! I am <strong>Monika Kadam</strong>, an
+                    MCA student interested in frontend and web
+                    development. I enjoy learning how websites
+                    are designed and developed using HTML, CSS
+                    and JavaScript.
+                </p>
+
+                <p>
+                    I am improving my coding and problem-solving
+                    skills through practical projects. My goal is
+                    to grow as a developer and create useful,
+                    user-friendly web applications.
+                </p>
+
+            </div>
+        </section>
+
+
+
+<!-- Skills Section -->
+<section class="section skills-section" id="skills">
+
+    <div class="section-heading">
+        <p class="section-label">WHAT I WORK WITH</p>
+        <h2>My Skills</h2>
+    </div>
+
+    <div class="skills-grid" id="skillsGrid">
+
+        <div class="skill-card">HTML5</div>
+        <div class="skill-card">CSS3</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">React.js</div>
+        <div class="skill-card">Python</div>
+        <div class="skill-card">SQL</div>
+        <div class="skill-card">Pandas</div>
+        <div class="skill-card">NumPy</div>
+        <div class="skill-card">Scikit-learn</div>
+        <div class="skill-card">MySQL</div>
+        <div class="skill-card">Responsive Design</div>
+
+        <!-- Add Skill Icon -->
+        <button type="button"
+                class="add-skill-card"
+                id="showSkillForm"
+                aria-label="Add a new skill">
+            +
+        </button>
+
+    </div>
+
+    <!-- Hidden input form -->
+    <form class="add-skill-form" id="skillForm" hidden>
+
+        <input
+            type="text"
+            id="skillInput"
+            placeholder="Enter skill name"
+            maxlength="35"
+            required>
+
+        <button type="submit" class="add-skill-button">
+            Add
+        </button>
+
+    </form>
+
+    <p class="skill-message" id="skillMessage"></p>
+
+</section>
+
+
+
+        <!-- Projects Section -->
+        <section class="section projects-section" id="projects">
+
+            <div class="section-heading">
+                <p class="section-label">SOME THINGS I'VE BUILT</p>
+                <h2>My Projects</h2>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- Project 1: Bloom Cafe -->
+                <article class="project-card">
+
+                    <p class="project-number">PROJECT 01</p>
+
+                    <h3>Bloom Cafe Landing Page</h3>
+
+                    <p>
+                        Developed a coffee shop landing page
+                        with a beautiful hero section, About
+                        section and menu cards with clickable
+                        images. Designed a responsive layout
+                        using HTML and CSS.
+                    </p>
+
+                    <p class="project-tech">
+                        HTML5 · CSS3 · Flexbox
+                    </p>
+
+                    <a class="project-link"
+                       href="https://github.com/Monika12348/Project/tree/062aacaee00edddff62f8024e20d02ade3625d56/WebDev-L1-LandingPage"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub Repository ↗
+                    </a>
+
+                </article>
+
+
+                <!-- Project 2: Resume Analyzer -->
+                <article class="project-card">
+
+                    <p class="project-number">PROJECT 02</p>
+
+                    <h3>Resume Analyzer</h3>
+
+                    <p>
+                     Developed a web-based Resume Analyzer and Builder that evaluates 
+                     resumes against job descriptions using keyword extraction and weighted 
+                     matching techniques. Implemented resume parsing, compatibility scoring, matched and missing keyword
+                      identification, and improvement suggestions. Also provided customizable resume templates and PDF download functionality.
+
+                   </p>
+
+                    <p class="project-tech">
+                        React.js · JavaScript · Node.js · Express.js · MySQL · NLP
+                    </p>
+
+                    <a class="project-link"
+                       href="https://github.com/Monika12348/Project/tree/062aacaee00edddff62f8024e20d02ade3625d56/Resume-app"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub Repository ↗
+                    </a>
+
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+
+            <div class="section-heading">
+                <p class="section-label">LET'S CONNECT</p>
+                <h2>Contact Me</h2>
+            </div>
+
+            <p class="contact-message">
+                Have a question or want to connect?
+                Feel free to contact me.
+            </p>
+
+            <div class="contact-details">
+
+                <p>
+                    <strong>Name:</strong> Monika Kadam
+                </p>
+
+                <p>
+                    <strong>Email:</strong> monikakadam285@gmail.com
+                </p>
+
+                <p>
+                    <strong>LinkedIn:</strong>
+                    <a href="https://www.linkedin.com/in/monika-kadam-40172b27b"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        My LinkedIn Profile
+                    </a>
+                </p>
+
+                <p>
+                    <strong>GitHub:</strong>
+                    <a href="https://github.com/Monika12348"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        My GitHub Profile
+                    </a>
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Monika Kadam.</p>
+    </footer>
+
+</body>
+</html>
